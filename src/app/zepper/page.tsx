@@ -392,22 +392,6 @@ export default async function ZepperPage() {
       />
 
       {/* Hero */}
-      {/* Zepper 0.2.5 and older: a filter list change on 23 December 2026 broke their ad blocker, and with it
-          the update check, so they can't update themselves. This page still works in them. */}
-      <div role="status" className="bg-[#ffd86b] px-5 py-2.5 text-center text-[0.92rem] leading-snug text-[#18245f]">
-        <strong>Videos or sites not loading in Zepper?</strong> A filter list change on 23 December broke the ad blocker
-        in Zepper 0.2.5 and older, and stopped them updating themselves.{" "}
-        <DownloadLink
-          href={DOWNLOAD}
-          intelHref={intel ? DOWNLOAD_INTEL : null}
-          linux={linux ? { href: LINUX_SECTION, children: "Download the fixed version" } : null}
-          className="font-semibold underline underline-offset-4"
-        >
-          Download the fixed version
-        </DownloadLink>{" "}
-        and install it over the old one; your tabs and settings stay.
-      </div>
-
       <section className={`${styles.grainDark} text-white`} style={{ background: NAVY, ...grain(0.18) }}>
         <header className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
           <Link href="/zepper" className={`${styles.display} flex items-center gap-2.5 text-lg font-bold`}>
